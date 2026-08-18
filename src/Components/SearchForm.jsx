@@ -57,7 +57,7 @@ export function SearchForm ( { onSearch, onTextFilter, initialText }) {
                     type="text" name={idSearchForm} id="char-search-form"
                     placeholder="Introduce tu personaje..."
                     onChange={handleTextChange}
-                    defaultValue={initialText}
+                    defaultValue={initialText ?? ""}
                     ref={inputRef}
                 />
                 <button className='text-white hover:bg-orange-500 bg-white rounded-2xl py-3 px-6 absolute right-10 md:right-[100px] lg:right-[200px]
