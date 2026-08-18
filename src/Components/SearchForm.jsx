@@ -42,6 +42,7 @@ export function SearchForm ( { onSearch, onTextFilter, initialText }) {
     }
     const handleClear = (event) => {
         event.preventDefault()
+        inputRef.current.value = ""
         onTextFilter("")
     }
 
