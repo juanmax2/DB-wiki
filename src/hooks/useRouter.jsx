@@ -18,7 +18,7 @@ export function useRouter () {
 
     function navigateTo(path) {
         const isGitHub = window.location.hostname.includes('github.io')
-        const base = isGitHub ? '/DragonBall-wiki' : ''
+        const base = isGitHub ? '/DB-wiki' : ''
 
         const fullPath = path.startsWith(base) ? path : `${base}${path}`
         window.history.pushState({}, '', fullPath)
